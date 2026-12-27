@@ -60,7 +60,7 @@ gradient diagnostics, particularly near the beta-binomial concentration limit.
 
 ## Bundled synthetic example
 
-`results/phase2/example/synthetic_counts.csv` contains 40 simulated observations
+`data/examples/synthetic_counts.csv` contains 40 simulated observations
 with seed 20261222, N = 200, detection ratios (2, 2.6), growth differences
 (0, 0.04) and beta-binomial concentration 80. The truth JSON preserves the setup.
 Applying another observation model to this example is an execution demonstration,

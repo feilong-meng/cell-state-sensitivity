@@ -9,16 +9,15 @@ shared-detection binomial inference, separate extensions for independent overdis
 and between-condition detection differences, a matched Gaussian comparison, and two
 published cell-line examples.
 
-Version `1.0.0` is prepared for archival release. The manuscript authors are Qibo Fu,
-Yanchun Ji, Yinglong Gao and Feilong Meng. Citation metadata are in `CITATION.cff`.
+Version `1.0.0` accompanies the manuscript by Qibo Fu, Yanchun Ji, Yinglong Gao
+and Feilong Meng. Citation metadata are in `CITATION.cff`.
 
 ## Installation
 
 The recorded analysis environment is **Python 3.13.9** on Linux, with NumPy 2.5.5,
 SciPy 1.18.1, Matplotlib 3.11.2 and pytest 9.2.0. All pip dependencies are pinned in
 `requirements.lock.txt`; the interpreter version is recorded separately in `.python-version`.
-Run commands from the repository root. No MATLAB, Excel or Inkscape installation is
-required for numerical reproduction.
+Run commands from the repository root.
 
 ```bash
 python3.13 -m venv .venv
@@ -34,9 +33,8 @@ unavailable. This affects layout, not numerical results.
 ## Quick verification without rerunning the benchmarks
 
 ```bash
-python scripts/verify_release.py
 python -m pytest -q
-python scripts/prepare_phase2_hcc38.py --check
+python scripts/prepare_hcc38.py --check
 python scripts/verify_results.py
 python scripts/verify_gfl_comparison.py
 python scripts/plot_all_figures.py
@@ -46,12 +44,10 @@ The test suite contains **48 tests**. Saved results cover 2,000 main count datas
 600 datasets for each separate extension and 800 Gaussian comparison datasets.
 The verification scripts check saved counts, seeds, bootstrap arithmetic, data and
 source fingerprints; they do not rerun those simulations. Plotting reads the saved
-results and requires no upstream download. `docs/figure_reproduction.md` maps scripts
-to Figures 1–4 and S1–S2; `docs/numerical_audits.md` documents additional checks.
-
-`verify_release.py` checks the delivered files against `SHA256SUMS`. Run it before
-regenerating results or figures: intentional regeneration can change bytes, ordering
-or embedded rendering metadata even when the numerical results agree.
+results and writes Figures 2–4, S1 and S2 to the local `figures/` directory. Finished
+figures are supplied with the manuscript rather than tracked in this repository.
+See `docs/figure_reproduction.md` for the plotting commands and
+`docs/numerical_checks.md` for optional optimisation checks.
 
 ## Data access and provenance
 
@@ -76,9 +72,9 @@ the same `data/reference/gfl2023/` paths. Downloaded `.m` files are ignored by G
 See `data/README.md` and `THIRD_PARTY_NOTICES.md` for attribution, transformations,
 licence scope and source URLs.
 
-## Full reproduction: Supplementary Table S5
+## Reproduce the analyses
 
-The following commands preserve the Table S5 arguments and seeds. **They overwrite
+The following commands use the manuscript's benchmark settings and seeds. **They overwrite
 the matching saved result files and can take substantial CPU time.** Use a separate
 copy of the release when retaining the supplied reference results. The worker count
 can be reduced without changing dataset seeds. Fetch the upstream reference inputs
@@ -93,39 +89,36 @@ python scripts/compare_gfl_real_data.py --starts 8 --seed 20261222
 python scripts/verify_gfl_comparison.py
 ```
 
-The historical CLI identifier `capture_drift` denotes a **between-condition difference
+The CLI option `--backend capture_drift` denotes a **between-condition difference
 in time-constant detection**, not drift through time. Parameter meanings, defaults
-and the seed rules are documented in `docs/commands.md`. Reproducibility concerns
-the numerical analysis; timing and optimiser output may vary across machines.
+and seed rules are documented in `docs/commands.md`. Count results are saved in
+`results/count_benchmarks/`, and Gaussian results in `results/comparison/`.
 
 ## Analyse a count table
 
 ```bash
 python scripts/analyze_counts.py \
-  --input results/phase2/example/synthetic_counts.csv \
-  --output results/phase2/example/my_analysis.json \
+  --input data/examples/synthetic_counts.csv \
+  --output results/example_analysis.json \
   --gamma 4 --model binomial --resamples 199 --seed 0
 ```
 
-The bundled example is explicitly synthetic. Required CSV fields are
+The bundled example is synthetic. Required CSV fields are
 `condition,time,initial,successes,trials`; `sample_id` is optional. `successes` and
 `trials` must be actual integer event counts. Published fractions without event
 denominators, including the HCC38 example, are not count-test inputs.
-See `docs/counts_input.md` for the input contract and interpretation.
+See `docs/counts_input.md` for the input format and interpretation.
 
 ## Contents
 
 | Directory/file | Purpose |
 |---|---|
-| `src/` | Five numerical modules; frozen analysis code |
+| `src/` | Core numerical modules |
 | `scripts/` | Benchmarks, input preparation, verification and plotting |
 | `tests/`, `pytest.ini` | 48 tests and the high-concentration regression fixture |
 | `data/` | Licensed inputs, extracted values and pinned provenance manifests |
-| `results/` | Per-dataset records, summaries, seeds and numerical diagnostics |
-| `figures/` | Editable SVG figures; regenerable statistical plots and schematic source |
+| `results/` | Per-dataset records, summaries, seeds and compact numerical checks |
 | `docs/` | Public reproduction and input documentation |
-| `SHA256SUMS` | Integrity inventory of the delivered release files |
-| `validation/` | Results of the local release validation |
 
 ## Model scope
 
@@ -137,11 +130,9 @@ The SW620 reproduction uses published means and idealised pure initial states.
 HCC38 comparisons are descriptive Gaussian fits because event denominators and
 cross-time/cross-condition culture pairing are unavailable.
 
-## Licence and archival release
+## Licence and citation
 
-Project-authored code and simulation materials are supplied under the MIT licence.
-Third-party experimental inputs retain their upstream licences; see
-`THIRD_PARTY_NOTICES.md`. The submitted code version and test data should be archived
-alongside the public development repository. `docs/releasing.md` describes the
-GitHub–Zenodo release sequence. The formal GitHub Release and archival DOI are pending
-Zenodo linkage; no DOI has been assigned yet.
+Project-authored code, scripts and simulation materials are released under the MIT
+licence (see `LICENSE`). Third-party experimental inputs retain their original
+licences; see `THIRD_PARTY_NOTICES.md` for attribution and licence details. Citation
+metadata for this release are provided in `CITATION.cff`.

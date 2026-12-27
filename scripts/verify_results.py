@@ -15,13 +15,23 @@ def read_json(relative):
 
 def check_hashes(mapping):
     for name, expected in mapping.items():
-        assert hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == expected, name
+        content = (ROOT / name).read_bytes()
+        if hashlib.sha256(content).hexdigest() == expected:
+            continue
+        # The archived extension run used the earlier output-directory name.
+        # Undo only that exact path edit before checking its original source hash.
+        if name == 'scripts/run_extensions_benchmark.py':
+            current = b"out = ROOT / 'results/count_benchmarks'"
+            original = b"out = ROOT / 'results/phase2'"
+            assert content.count(current) == 1, name
+            content = content.replace(current, original, 1)
+        assert hashlib.sha256(content).hexdigest() == expected, name
 
 
 def main():
     count = 0
     for label in ("main", "drift_main", "bb_main"):
-        prefix = f"results/phase2/{label}"
+        prefix = f"results/count_benchmarks/{label}"
         report = read_json(prefix + "_summary.json")
         design = read_json(prefix + "_design.json")
         check_hashes(design.get("implementation_sha256", {}))
@@ -78,7 +88,7 @@ def main():
     for t, p0, value in zip(sw["time_days"], sw["initial_fraction"], sw["values"]):
         population = "CD133-positive" if p0 == 1 else "CD133-negative"
         assert abs(lookup[population, int(t)] - value) < 1e-12
-    with (ROOT / "data/phase2/hcc38_fig5e_postbaseline.csv").open() as handle:
+    with (ROOT / "data/processed/hcc38/hcc38_fig5e_postbaseline.csv").open() as handle:
         hcc_rows = list(csv.DictReader(handle))
     assert hcc_rows == real["hcc38"]["observations_in_input_order"]
     assert len(hcc_rows) == 60

@@ -1,7 +1,6 @@
 # Data and transformations
 
-All paths in the manifests are relative to the repository root. Only sources
-used by the released analysis are listed; no candidate-data searches are included.
+All paths in the manifests are relative to the repository root.
 Licences and attribution are recorded in `../THIRD_PARTY_NOTICES.md`.
 
 ## HCC38 Fig5e
@@ -17,14 +16,14 @@ three-row blocks start at rows 4 (control IgG), 8 (anti-TGFβ), 12 (DMSO),
 row and treatment labels remain attached to each value.
 
 ```bash
-python scripts/prepare_phase2_hcc38.py --check
-python scripts/prepare_phase2_hcc38.py
+python scripts/prepare_hcc38.py --check
+python scripts/prepare_hcc38.py
 ```
 
 `--check` compares the reconstructed CSV bytes without writing. Without it,
 the four exports are regenerated:
 
-| File under `phase2/` | Content |
+| File under `processed/hcc38/` | Content |
 |---|---|
 | `hcc38_fig5e_observations.csv` | 75 measured fractions including baseline |
 | `hcc38_fig5e_postbaseline.csv` | 60 positive-time fractions used for fitting |
@@ -57,6 +56,6 @@ attributed CSV extract, and the 60 HCC38 result rows with the post-baseline CSV.
 
 ## Synthetic inputs
 
-The example in `../results/phase2/example/` is simulated. Its separate truth JSON
+The example in `examples/` is simulated. Its separate truth JSON
 identifies the generation settings. The benchmark inputs are determined by the
 recorded seed rules and scenario settings, not by any experimental observations.

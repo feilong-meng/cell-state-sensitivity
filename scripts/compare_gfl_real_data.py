@@ -240,7 +240,7 @@ def main():
                                                     sw_fits[MODEL_ORDER[2]]["prediction"])))
     if max_prediction_difference > 1e-12:
         raise ArithmeticError("Expected exact single-condition Gamma-4 compatibility")
-    hcc_path = ROOT / "data/phase2/hcc38_fig5e_postbaseline.csv"
+    hcc_path = ROOT / "data/processed/hcc38/hcc38_fig5e_postbaseline.csv"
     with hcc_path.open(newline="") as handle:
         rows = list(csv.DictReader(handle))
     if len(rows) != 60:

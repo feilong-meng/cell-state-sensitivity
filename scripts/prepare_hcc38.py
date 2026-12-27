@@ -17,7 +17,7 @@ from xlsx_values import DATA, read_xlsx
 
 
 SOURCE = DATA / "raw/emt/Experimetal Data/Yamamoto et al. 2017/EMT2017-data.xlsx"
-OUTPUT = DATA / "phase2"
+OUTPUT = DATA / "processed/hcc38"
 BLOCKS = [
     (4, "control_IgG", "control_IgG"),
     (8, "anti_TGFbeta", "control_IgG"),

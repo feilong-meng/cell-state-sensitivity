@@ -96,7 +96,7 @@ def main():
     parser.add_argument('--label', default='extensions')
     args = parser.parse_args()
     selected = [s for s in SCENARIOS if args.backend == 'all' or s['backend'] == args.backend]
-    out = ROOT / 'results/phase2'
+    out = ROOT / 'results/count_benchmarks'
     out.mkdir(exist_ok=True)
     design = {'date': '2026-12-22', 'arguments': vars(args), 'scenarios': selected,
               'alpha': .05, 'gamma': 4., 'delta_definition': 'abs(log(d1)-log(d2)) <= delta',

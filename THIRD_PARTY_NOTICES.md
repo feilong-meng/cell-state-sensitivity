@@ -13,10 +13,9 @@ Pinned commit: `24ea69d156283069922f8f54cb83e4c84db7d3af`.
 The upstream repository supplies a CC0-1.0 dedication. Its complete, unchanged
 text is retained at `data/raw/emt/LICENSE`. The included workbook is
 `Experimetal Data/Yamamoto et al. 2017/EMT2017-data.xlsx` (the source spelling is
-preserved). Derived `data/phase2/hcc38_fig5e_*.csv` files and the observed HCC38
+preserved). Derived `data/processed/hcc38/hcc38_fig5e_*.csv` files and the observed HCC38
 values in `results/comparison/real_data_comparison.json` are attributed to this
 workbook. Source URLs, file size and SHA256 are in `data/source_manifest.json`.
-Only Fig5e is analysed; source row identities do not establish culture pairing.
 
 ## SW620: Yang et al. (2012), tabulated by Wang et al. (2014)
 
@@ -24,20 +23,20 @@ Article and supplement: https://doi.org/10.1371/journal.pone.0084654
 
 Wang et al. (2014), *Dynamics between Cancer Cell Subpopulations Reveals a Model
 Coordinating with Both Hierarchical and Stochastic Concepts*.
-The PLOS article is distributed under the Creative Commons Attribution licence;
-the source article links the applicable licence terms. Numerical inputs here
-are extracted from File S1, Tables S2/S3, based on the Yang et al. experiment.
+Numerical inputs are extracted from File S1, Tables S2/S3, based on the Yang et al.
+experiment.
 
 © 2014 Wang et al. Distributed under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), as linked by the source
-article. The numerical extracts retain this attribution and licence.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), as linked in the
+[source article's copyright notice](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084654).
+The numerical extracts retain this attribution and licence.
 
 `data/processed/sw620_reported_means.csv` contains the 24 positive-time,
 CD133-positive mean fractions: reported percentages divided by 100, with source
 table and time retained. These values also occur in the saved real-data result.
 They agree with the two fixed Gunnarsson input arrays to numerical precision.
 The original binary supplement is identified by URL and SHA256 in the source
-manifest but is not bundled. No biological replicate counts are reconstructed.
+manifest but is not bundled.
 This attribution and the source licence accompany these numerical extracts.
 
 ## Gunnarsson, Foo and Leder (2023): equation and input reference
@@ -56,5 +55,4 @@ retrieves them for local use, verifies the exact bytes and never executes them.
 The `.gitignore` excludes these downloads from a subsequent Git commit.
 
 The Python Gaussian model implements the published measurement-error Model
-Ia/IIa equations. It does not distribute translated MATLAB source, execute the
-authors' MATLAB or reproduce their full branching-process covariance model.
+Ia/IIa equations. Translated MATLAB source is not distributed.

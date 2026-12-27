@@ -14,7 +14,7 @@ NAME = 'Figure_2_count_benchmark'
 FONT = publication_font()
 W, H = 178, 143
 CORE, EXT = '#167c80', '#385a99'
-sources = {k: ROOT / f'results/phase2/{k}_summary.json'
+sources = {k: ROOT / f'results/count_benchmarks/{k}_summary.json'
            for k in ['main', 'bb_main', 'drift_main']}
 blocks = {k: {r['scenario']: r for r in json.loads(p.read_text())['summaries']}
           for k, p in sources.items()}

@@ -22,12 +22,12 @@ from cellstate_bias import fraction_two_state, neutralization_threshold
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path,
-                        default=ROOT / 'results/phase2/hcc38_bound_sensitivity.json')
+                        default=ROOT / 'results/numerical_checks/hcc38_bound_sensitivity.json')
     args = parser.parse_args()
-    source = ROOT / 'data/phase2/hcc38_fig5e_postbaseline.csv'
-    base = json.loads((ROOT / 'results/audits/hcc38_bound_starting_fits.json').read_text())
+    source = ROOT / 'data/processed/hcc38/hcc38_fig5e_postbaseline.csv'
+    base = json.loads((ROOT / 'data/processed/hcc38_bound_starting_fits.json').read_text())
     if hashlib.sha256(source.read_bytes()).hexdigest() != base['observations_sha256']:
-        raise ValueError('Observation bytes differ from the saved rate-bound audit input')
+        raise ValueError('Observation bytes differ from the saved rate-bound analysis input')
     with source.open(newline='') as handle:
         rows = list(csv.DictReader(handle))
     rng = np.random.default_rng(202612223)

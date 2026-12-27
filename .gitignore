@@ -25,8 +25,9 @@ manuscript/
 .idea/
 .vscode/
 
-# Optional previews and generated reports; SVG sources remain trackable
-figures/*.png
+# Generated figures and reports
+/figures/
 results/comparison/verification.json
 results/comparison/real_data_comparison.md
-results/phase2/example/my_analysis.json
+results/example_analysis.json
+results/numerical_checks/*_rerun.json

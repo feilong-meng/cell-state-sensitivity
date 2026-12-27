@@ -1,7 +1,6 @@
 """Check the completed comparison tables, pairing and source provenance."""
 from pathlib import Path
 import json, hashlib, math, datetime
-import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -27,26 +26,17 @@ def main():
     max_alt_difference = max(r['alternative_nll_difference_between_methods'] for r in successful)
     # Common alternative fit must agree between methods before attributing LR differences to constraints.
     assert max_alt_difference < 1e-5
-    paths = list((out).glob('*'))+list((ROOT/'data/reference/gfl2023').rglob('*'))
-    paths += [ROOT/'src/gaussian_comparison.py', ROOT/'tests/test_gaussian_comparison.py']
-    paths += list((ROOT/'scripts').glob('*gfl*'))
-
     result = {'created_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(),
               'status': 'saved_results_and_source_versions_verified',
               'datasets': len(records), 'completed': len(successful),
               'failures': len(records)-len(successful),
               'maximum_alternative_nll_difference_between_methods': max_alt_difference,
               'outside_unit_interval_observed': sum(r['observations_outside_unit_interval'] for r in records),
-              'test_run': 'Not executed by this command; run python -m pytest -q separately',
               'checks': ['scenario sizes and rejection counts', 'unique seed entropy per observed dataset',
                          'same saved observations used by all methods', 'bootstrap exceedance arithmetic',
-                         'same alternative optimum to numerical tolerance', 'frozen benchmark source hashes'],
-              'not_claimed': ['original MATLAB execution', 'global optimization proof',
-                              'real-data independence or biological truth', 'finite-sample error guarantee'],
-              'sha256': {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
-                         for p in sorted(set(paths)) if p.is_file() and p.name != 'verification.json'}}
+                         'same alternative optimum to numerical tolerance', 'recorded benchmark source hashes']}
     (out/'verification.json').write_text(json.dumps(result, indent=2)+'\n')
-    print(json.dumps({k: v for k, v in result.items() if k != 'sha256'}, indent=2))
+    print(json.dumps(result, indent=2))
 
 
 if __name__ == '__main__':

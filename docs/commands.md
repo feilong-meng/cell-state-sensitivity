@@ -1,7 +1,6 @@
 # Reproduction commands and parameters
 
-The six exact Table S5 commands appear in the root README. The CLI spellings
-remain unchanged to preserve source fingerprints. In particular, `capture`
+The main reproduction commands appear in the root README. In the CLI, `capture`
 means detection and `capture_drift` means a condition-to-condition difference
 in constant detection ratios. The corresponding model does not allow detection
 to change over time.
@@ -14,7 +13,7 @@ in its `SCENARIOS` constant and the archived `main_design.json`.
 
 `run_extensions_benchmark.py` runs separate beta-binomial and detection-difference
 extensions. It does not combine them. The manuscript uses one invocation per
-backend, with the labels shown in Table S5.
+backend, with the labels shown in the README.
 
 | Option | Default | Meaning |
 |---|---|---|
@@ -35,10 +34,8 @@ are the dataset seed plus one. This gives 200 distinct dataset seeds within
 each scenario, but reuses 100 seeds between adjacent main scenarios: there are
 1,100 distinct seeds across the 2,000 main analyses. The extensions preserve
 the relevant source indices for matched data generation. Monte Carlo intervals
-are calculated separately by scenario; the combined record count is not a
-claim of independent simulation streams across all scenarios. Do not use an
-independent-samples comparison of scenario rates without accounting for this
-reuse. The release preserves the published seed rule and all saved results.
+are calculated separately by scenario. Comparisons between scenarios should
+account for the shared streams.
 
 ## Matched Gaussian comparison
 
@@ -58,23 +55,27 @@ reads the two downloaded Model Ia/IIa input scripts and the included HCC38
 post-baseline CSV. It saves fitted parameters, predictions, information criteria
 for SW620, descriptive fit gaps for HCC38, and numerical boundary diagnostics.
 Its PNG/PDF outputs are basic analysis plots; use `plot_all_figures.py` for the
-publication SVG layout.
+manuscript-style SVGs. Final figure layout can be adjusted in a vector editor.
 
 ## Verification and data preparation
 
-- `verify_release.py`: checks `SHA256SUMS`; no options or fitting.
-- `verify_results.py`: checks the supplied benchmark summaries, data and frozen
+The saved source fingerprints remain those of the original analyses.
+For the extension runner, verification reverses its single output-directory
+rename before checking the original whole-file hash; no numerical code changes
+are accepted by this check.
+
+- `verify_results.py`: checks the supplied benchmark summaries, data and recorded
   source hashes; no options or fitting.
 - `verify_gfl_comparison.py`: checks the 800 Gaussian records and rewrites a
   verification report; does not execute pytest.
-- `prepare_phase2_hcc38.py --check`: reconstructs CSVs from the pinned workbook
+- `prepare_hcc38.py --check`: reconstructs CSVs from the pinned workbook
   in memory and compares bytes. Omit `--check` to regenerate the exports.
 - `fetch_reference_data.py`: `--dataset gfl` (default), `hcc38` or `all`;
   `--check` validates existing files; `--from-local PATH` copies from an existing
   repository root; `--directory PATH` changes the destination root. All transfers
   validate the expected byte count and SHA256, and reject conflicting files.
-- `plot_all_figures.py`: redraws Figures 2–4, S1 and S2 from saved results;
-  preserves the editable Figure 1 schematic. No fitting.
+- `plot_all_figures.py`: redraws Figures 2–4, S1 and S2 from saved results into
+  the local `figures/` directory. No fitting.
 
-See `numerical_audits.md` for the optional optimisation and boundary audits,
+See `numerical_checks.md` for optional optimisation and boundary checks,
 and `counts_input.md` for all options of the count-analysis interface.

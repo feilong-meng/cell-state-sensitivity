@@ -19,7 +19,7 @@ abstract: >-
   analysis of equal-growth compatibility under biased cell-state detection.
   Includes binomial inference, separate overdispersion and between-condition
   detection extensions, a matched Gaussian comparison and published cell-line
-  examples. Third-party data retain their source licences.
+  examples.
 keywords:
   - cell-state plasticity
   - differential growth

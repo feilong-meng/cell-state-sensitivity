@@ -1,8 +1,8 @@
 {
   "description": "Saved numerical starting matrices used by the HCC38 rate-bound sensitivity calculation; not an alternative final model comparison.",
-  "source_artifact": "historical results/phase2/hcc38_model_check.json",
+  "source_artifact": "hcc38_model_check.json (source record for the saved starting matrices)",
   "source_artifact_sha256": "a7cb57a12f4f28bb1a97618fc38bbd0c5d20d1b8715e2a50293efc69ad2023a6",
-  "observations": "data/phase2/hcc38_fig5e_postbaseline.csv",
+  "observations": "data/processed/hcc38/hcc38_fig5e_postbaseline.csv",
   "observations_sha256": "7c081d6b5ae91b4872a45713ec57b18041f4812b9e5fc2b8ecf74ee68e5c8529",
   "individual_conditions": [
     {

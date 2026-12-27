@@ -72,7 +72,7 @@ def main():
     parser.add_argument('--label',default='main')
     args=parser.parse_args();start=time.perf_counter()
     jobs=[(sid,rep,args.resamples,args.trials) for sid in range(len(SCENARIOS)) for rep in range(args.replicates)]
-    records=[];out=ROOT/'results/phase2';out.mkdir(exist_ok=True)
+    records=[];out=ROOT/'results/count_benchmarks';out.mkdir(exist_ok=True)
     config={'date':'2026-12-22','scenarios':SCENARIOS,'arguments':vars(args),
             'alpha':.05,'test':'Fitted-null parametric-bootstrap LR; no exact finite-sample guarantee',
             'units':'days, independent samples of known size',

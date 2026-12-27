@@ -29,7 +29,7 @@
       "sha256": "3364cb972c7df089374bf59c35f94523defbb6098688c074aa85e1725bdf9fe6"
     },
     {
-      "path": "data/phase2/hcc38_fig5e_postbaseline.csv",
+      "path": "data/processed/hcc38/hcc38_fig5e_postbaseline.csv",
       "bytes": 18055,
       "sha256": "7c081d6b5ae91b4872a45713ec57b18041f4812b9e5fc2b8ecf74ee68e5c8529"
     },
