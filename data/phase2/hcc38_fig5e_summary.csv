@@ -1,0 +1,26 @@
+dataset,condition,matched_control,time_days,fraction_M_mean,fraction_M_sample_sd,source_rows,notes
+HCC38_Yamamoto2017_Fig5e,control_IgG,control_IgG,0,0.0013666666666666666,0.0007505553499465135,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,control_IgG,control_IgG,3,0.0408,0.00748398289682706,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,control_IgG,control_IgG,6,0.10596666666666667,0.010971022437919514,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,control_IgG,control_IgG,9,0.15163333333333331,0.00662746809372428,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,control_IgG,control_IgG,12,0.17629999999999998,0.010965856099730649,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,anti_TGFbeta,control_IgG,0,0.0013666666666666666,0.0007505553499465135,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,anti_TGFbeta,control_IgG,3,0.023133333333333332,0.003134219732777735,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,anti_TGFbeta,control_IgG,6,0.06893333333333333,0.00392088425400869,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,anti_TGFbeta,control_IgG,9,0.0743,0.004491102314577127,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,anti_TGFbeta,control_IgG,12,0.08633333333333335,0.006798774399355619,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,DMSO,DMSO,0,0.0013666666666666666,0.0007505553499465135,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,DMSO,DMSO,3,0.0427,0.008031811750782011,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,DMSO,DMSO,6,0.11173333333333334,0.013676378662984342,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,DMSO,DMSO,9,0.1457,0.010633437826027846,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,DMSO,DMSO,12,0.16816666666666666,0.007718376340483363,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,LGK974,DMSO,0,0.0013666666666666666,0.0007505553499465135,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,LGK974,DMSO,3,0.041299999999999996,0.0036510272527057403,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,LGK974,DMSO,6,0.11486666666666666,0.013947879169728035,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,LGK974,DMSO,9,0.15543333333333334,0.015048698725582002,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,LGK974,DMSO,12,0.185,0.023315874420660278,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,AG490,DMSO,0,0.0013666666666666666,0.0007505553499465135,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,AG490,DMSO,3,0.033466666666666665,0.004188476254359495,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,AG490,DMSO,6,0.07526666666666666,0.007356856212631409,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,AG490,DMSO,9,0.08499999999999999,0.01077914653393301,3,Descriptive summary; time and cross-arm dependence not identified
+HCC38_Yamamoto2017_Fig5e,AG490,DMSO,12,0.0823,0.004503332099679085,3,Descriptive summary; time and cross-arm dependence not identified

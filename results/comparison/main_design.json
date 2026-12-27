@@ -1,0 +1,46 @@
+{
+  "arguments": {
+    "replicates": 200,
+    "resamples": 199,
+    "workers": 12,
+    "label": "main"
+  },
+  "scenarios": [
+    {
+      "name": "null_unbiased",
+      "capture": 1.0,
+      "growth": 0.0
+    },
+    {
+      "name": "null_biased",
+      "capture": 2.0,
+      "growth": 0.0
+    },
+    {
+      "name": "selection_unbiased",
+      "capture": 1.0,
+      "growth": 0.08
+    },
+    {
+      "name": "selection_biased",
+      "capture": 2.0,
+      "growth": 0.08
+    }
+  ],
+  "sigma": 0.02,
+  "sampling": "40 independent additive Gaussian proportions, two pure initial states, times 2:2:20",
+  "variance_model": "One profiled variance per dynamical condition, shared over its initial states/times",
+  "baseline": "Python equation reimplementation of GFL 2023 Model Ia/IIa; multi-condition product LR constructed here",
+  "comparison": "All methods share data, mean dynamics, optimization domain and variance model; Gamma differs",
+  "not_a_comparison_of": [
+    "authors MATLAB software runtime",
+    "full branching-process model",
+    "cell-number inference"
+  ],
+  "alpha": 0.05,
+  "no_clipping": true,
+  "source_sha256": {
+    "src/gaussian_comparison.py": "c003a25dcb85cb4f73ac823e56ed0a637b7d3961d42fa89070017bb52bc96503",
+    "scripts/run_gfl_comparison.py": "20673c0278b31d785d7bf706164b7c661ab7d68186836158ffc009fab0745c0e"
+  }
+}

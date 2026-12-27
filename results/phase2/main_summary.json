@@ -1,0 +1,295 @@
+{
+  "design": {
+    "date": "2026-12-22",
+    "scenarios": [
+      {
+        "name": "null_unbiased",
+        "kind": "in_model_null",
+        "capture": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "name": "null_biased_interior",
+        "kind": "in_model_null",
+        "capture": [
+          2.0,
+          2.0
+        ]
+      },
+      {
+        "name": "null_capture_boundary",
+        "kind": "in_model_null",
+        "capture": [
+          4.0,
+          4.0
+        ]
+      },
+      {
+        "name": "null_near_boundary",
+        "kind": "in_model_null",
+        "capture": [
+          3.8,
+          3.8
+        ]
+      },
+      {
+        "name": "null_slow_switching",
+        "kind": "in_model_null",
+        "capture": [
+          2.0,
+          2.0
+        ],
+        "rates": [
+          [
+            0.003,
+            0.002
+          ],
+          [
+            0.002,
+            0.004
+          ]
+        ]
+      },
+      {
+        "name": "selection_moderate",
+        "kind": "detectable_alternative",
+        "capture": [
+          2.0,
+          2.0
+        ],
+        "growth_difference": [
+          0.0,
+          0.04
+        ]
+      },
+      {
+        "name": "selection_strong",
+        "kind": "detectable_alternative",
+        "capture": [
+          2.0,
+          2.0
+        ],
+        "growth_difference": [
+          0.0,
+          0.08
+        ]
+      },
+      {
+        "name": "selection_equivalent_to_null",
+        "kind": "observational_null",
+        "capture": [
+          2.0,
+          2.0
+        ],
+        "growth_difference": [
+          0.08,
+          0.09
+        ]
+      },
+      {
+        "name": "capture_drift_no_selection",
+        "kind": "assumption_violation",
+        "capture": [
+          2.0,
+          2.6
+        ]
+      },
+      {
+        "name": "overdispersed_no_selection",
+        "kind": "assumption_violation",
+        "capture": [
+          2.0,
+          2.0
+        ],
+        "overdispersion": 80.0
+      }
+    ],
+    "arguments": {
+      "replicates": 200,
+      "resamples": 199,
+      "trials": 500,
+      "workers": 12,
+      "label": "main"
+    },
+    "alpha": 0.05,
+    "test": "Fitted-null parametric-bootstrap LR; no exact finite-sample guarantee",
+    "units": "days, independent samples of known size",
+    "purpose": "Method development benchmark, not biological findings"
+  },
+  "summaries": [
+    {
+      "scenario": "null_unbiased",
+      "kind": "in_model_null",
+      "completed": 200,
+      "failures": 0,
+      "rejections": 5,
+      "rejection_fraction": 0.025,
+      "wilson_95_mc_interval": [
+        0.010724719651761264,
+        0.05717834040664198
+      ],
+      "unbiased_baseline_rejections": 7,
+      "naive_interior_chi2_rejections": 8,
+      "rho_at_boundary_count": 0,
+      "alternative_computational_boundary_count": 0,
+      "individually_neutralizable_count": 200
+    },
+    {
+      "scenario": "null_biased_interior",
+      "kind": "in_model_null",
+      "completed": 200,
+      "failures": 0,
+      "rejections": 14,
+      "rejection_fraction": 0.07,
+      "wilson_95_mc_interval": [
+        0.042152171828342806,
+        0.11405480885610647
+      ],
+      "unbiased_baseline_rejections": 200,
+      "naive_interior_chi2_rejections": 13,
+      "rho_at_boundary_count": 0,
+      "alternative_computational_boundary_count": 0,
+      "individually_neutralizable_count": 200
+    },
+    {
+      "scenario": "null_capture_boundary",
+      "kind": "in_model_null",
+      "completed": 200,
+      "failures": 0,
+      "rejections": 11,
+      "rejection_fraction": 0.055,
+      "wilson_95_mc_interval": [
+        0.03098534170345884,
+        0.0957869987723084
+      ],
+      "unbiased_baseline_rejections": 200,
+      "naive_interior_chi2_rejections": 18,
+      "rho_at_boundary_count": 100,
+      "alternative_computational_boundary_count": 0,
+      "individually_neutralizable_count": 41
+    },
+    {
+      "scenario": "null_near_boundary",
+      "kind": "in_model_null",
+      "completed": 200,
+      "failures": 0,
+      "rejections": 11,
+      "rejection_fraction": 0.055,
+      "wilson_95_mc_interval": [
+        0.03098534170345884,
+        0.0957869987723084
+      ],
+      "unbiased_baseline_rejections": 200,
+      "naive_interior_chi2_rejections": 13,
+      "rho_at_boundary_count": 73,
+      "alternative_computational_boundary_count": 0,
+      "individually_neutralizable_count": 61
+    },
+    {
+      "scenario": "null_slow_switching",
+      "kind": "in_model_null",
+      "completed": 200,
+      "failures": 0,
+      "rejections": 10,
+      "rejection_fraction": 0.05,
+      "wilson_95_mc_interval": [
+        0.02738264560076393,
+        0.08957814813877599
+      ],
+      "unbiased_baseline_rejections": 11,
+      "naive_interior_chi2_rejections": 15,
+      "rho_at_boundary_count": 96,
+      "alternative_computational_boundary_count": 0,
+      "individually_neutralizable_count": 36
+    },
+    {
+      "scenario": "selection_moderate",
+      "kind": "detectable_alternative",
+      "completed": 200,
+      "failures": 0,
+      "rejections": 56,
+      "rejection_fraction": 0.28,
+      "wilson_95_mc_interval": [
+        0.22236889773949026,
+        0.3459230458665071
+      ],
+      "unbiased_baseline_rejections": 196,
+      "naive_interior_chi2_rejections": 60,
+      "rho_at_boundary_count": 0,
+      "alternative_computational_boundary_count": 0,
+      "individually_neutralizable_count": 200
+    },
+    {
+      "scenario": "selection_strong",
+      "kind": "detectable_alternative",
+      "completed": 200,
+      "failures": 0,
+      "rejections": 157,
+      "rejection_fraction": 0.785,
+      "wilson_95_mc_interval": [
+        0.7229769265100339,
+        0.8362812374549242
+      ],
+      "unbiased_baseline_rejections": 191,
+      "naive_interior_chi2_rejections": 154,
+      "rho_at_boundary_count": 0,
+      "alternative_computational_boundary_count": 0,
+      "individually_neutralizable_count": 200
+    },
+    {
+      "scenario": "selection_equivalent_to_null",
+      "kind": "observational_null",
+      "completed": 200,
+      "failures": 0,
+      "rejections": 3,
+      "rejection_fraction": 0.015,
+      "wilson_95_mc_interval": [
+        0.00511423779325831,
+        0.04316572879269026
+      ],
+      "unbiased_baseline_rejections": 10,
+      "naive_interior_chi2_rejections": 5,
+      "rho_at_boundary_count": 0,
+      "alternative_computational_boundary_count": 0,
+      "individually_neutralizable_count": 200
+    },
+    {
+      "scenario": "capture_drift_no_selection",
+      "kind": "assumption_violation",
+      "completed": 200,
+      "failures": 0,
+      "rejections": 34,
+      "rejection_fraction": 0.17,
+      "wilson_95_mc_interval": [
+        0.12427907912586969,
+        0.22815883628312625
+      ],
+      "unbiased_baseline_rejections": 200,
+      "naive_interior_chi2_rejections": 36,
+      "rho_at_boundary_count": 0,
+      "alternative_computational_boundary_count": 0,
+      "individually_neutralizable_count": 199
+    },
+    {
+      "scenario": "overdispersed_no_selection",
+      "kind": "assumption_violation",
+      "completed": 200,
+      "failures": 0,
+      "rejections": 87,
+      "rejection_fraction": 0.435,
+      "wilson_95_mc_interval": [
+        0.36815725502699076,
+        0.504292637402054
+      ],
+      "unbiased_baseline_rejections": 187,
+      "naive_interior_chi2_rejections": 87,
+      "rho_at_boundary_count": 4,
+      "alternative_computational_boundary_count": 0,
+      "individually_neutralizable_count": 174
+    }
+  ],
+  "runtime_seconds": 208.55177299599995,
+  "warning": "Rejection under assumption violations is not evidence of true selection. Monte Carlo intervals quantify benchmark uncertainty only."
+}

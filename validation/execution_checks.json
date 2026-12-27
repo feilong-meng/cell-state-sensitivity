@@ -1,0 +1,109 @@
+[
+  {
+    "command": [
+      "python",
+      "scripts/fetch_reference_data.py",
+      "--dataset",
+      "gfl",
+      "--from-local",
+      "<existing local source>"
+    ],
+    "exit_code": 0,
+    "seconds": 0.03
+  },
+  {
+    "command": [
+      "python",
+      "scripts/fetch_reference_data.py",
+      "--dataset",
+      "gfl",
+      "--check"
+    ],
+    "exit_code": 0,
+    "seconds": 0.02
+  },
+  {
+    "command": [
+      "python",
+      "scripts/run_joint_benchmark.py",
+      "--replicates",
+      "1",
+      "--resamples",
+      "19",
+      "--trials",
+      "100",
+      "--workers",
+      "1",
+      "--label",
+      "release_smoke"
+    ],
+    "exit_code": 0,
+    "seconds": 1.63
+  },
+  {
+    "command": [
+      "python",
+      "scripts/run_extensions_benchmark.py",
+      "--backend",
+      "all",
+      "--replicates",
+      "1",
+      "--resamples",
+      "19",
+      "--trials",
+      "100",
+      "--workers",
+      "1",
+      "--label",
+      "release_smoke"
+    ],
+    "exit_code": 0,
+    "seconds": 2.66
+  },
+  {
+    "command": [
+      "python",
+      "scripts/run_gfl_comparison.py",
+      "--replicates",
+      "1",
+      "--resamples",
+      "19",
+      "--workers",
+      "1",
+      "--label",
+      "release_smoke"
+    ],
+    "exit_code": 0,
+    "seconds": 1.22
+  },
+  {
+    "command": [
+      "python",
+      "scripts/compare_gfl_real_data.py",
+      "--starts",
+      "8",
+      "--seed",
+      "20261222"
+    ],
+    "exit_code": 0,
+    "seconds": 2.31
+  },
+  {
+    "command": [
+      "python",
+      "scripts/analyze_counts.py",
+      "--input",
+      "results/phase2/example/synthetic_counts.csv",
+      "--output",
+      "results/phase2/example/release_smoke.json",
+      "--gamma",
+      "4",
+      "--resamples",
+      "19",
+      "--seed",
+      "20261223"
+    ],
+    "exit_code": 0,
+    "seconds": 0.3
+  }
+]

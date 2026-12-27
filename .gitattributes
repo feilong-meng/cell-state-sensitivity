@@ -1,0 +1,3 @@
+# Preserve the exact bytes of archived inputs and SHA256-verified results.
+# In particular, do not normalise the CRLF endings in source CSV exports.
+* -text

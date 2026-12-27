@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-22",
+  "arguments": {
+    "backend": "capture_drift",
+    "replicates": 200,
+    "resamples": 199,
+    "trials": 500,
+    "delta": 0.3,
+    "workers": 12,
+    "label": "drift_main"
+  },
+  "scenarios": [
+    {
+      "name": "drift_shared_null",
+      "backend": "capture_drift",
+      "source_sid": 1,
+      "kind": "in_model_null",
+      "settings": {
+        "capture": [
+          2.0,
+          2.0
+        ]
+      }
+    },
+    {
+      "name": "drift_selection",
+      "backend": "capture_drift",
+      "source_sid": 6,
+      "kind": "detectable_alternative",
+      "settings": {
+        "capture": [
+          2.0,
+          2.0
+        ],
+        "growth_difference": [
+          0.0,
+          0.08
+        ]
+      }
+    },
+    {
+      "name": "drift_variable_capture_null",
+      "backend": "capture_drift",
+      "source_sid": 8,
+      "kind": "in_model_null",
+      "settings": {
+        "capture": [
+          2.0,
+          2.6
+        ]
+      }
+    }
+  ],
+  "alpha": 0.05,
+  "gamma": 4.0,
+  "delta_definition": "abs(log(d1)-log(d2)) <= delta",
+  "beta_binomial_concentration": "One common kappa, separately estimated in null and alternative",
+  "status": "Development benchmark chosen after main benchmark; not independent confirmation",
+  "seed_rule": "2026122200 + source_sid*100000 + replicate*1000; paired with main where observation model matches",
+  "warning": "Neither extension handles correlated longitudinal or culture measurements; not combined with each other"
+}

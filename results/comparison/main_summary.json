@@ -1,0 +1,219 @@
+{
+  "design": {
+    "arguments": {
+      "replicates": 200,
+      "resamples": 199,
+      "workers": 12,
+      "label": "main"
+    },
+    "scenarios": [
+      {
+        "name": "null_unbiased",
+        "capture": 1.0,
+        "growth": 0.0
+      },
+      {
+        "name": "null_biased",
+        "capture": 2.0,
+        "growth": 0.0
+      },
+      {
+        "name": "selection_unbiased",
+        "capture": 1.0,
+        "growth": 0.08
+      },
+      {
+        "name": "selection_biased",
+        "capture": 2.0,
+        "growth": 0.08
+      }
+    ],
+    "sigma": 0.02,
+    "sampling": "40 independent additive Gaussian proportions, two pure initial states, times 2:2:20",
+    "variance_model": "One profiled variance per dynamical condition, shared over its initial states/times",
+    "baseline": "Python equation reimplementation of GFL 2023 Model Ia/IIa; multi-condition product LR constructed here",
+    "comparison": "All methods share data, mean dynamics, optimization domain and variance model; Gamma differs",
+    "not_a_comparison_of": [
+      "authors MATLAB software runtime",
+      "full branching-process model",
+      "cell-number inference"
+    ],
+    "alpha": 0.05,
+    "no_clipping": true,
+    "source_sha256": {
+      "src/gaussian_comparison.py": "c003a25dcb85cb4f73ac823e56ed0a637b7d3961d42fa89070017bb52bc96503",
+      "scripts/run_gfl_comparison.py": "20673c0278b31d785d7bf706164b7c661ab7d68186836158ffc009fab0745c0e"
+    }
+  },
+  "runtime_seconds": 159.64573874300004,
+  "summaries": [
+    {
+      "scenario": "null_unbiased",
+      "completed": 200,
+      "failures": 0,
+      "observations_outside_unit_interval": 1,
+      "methods": {
+        "gfl_product_chi2": {
+          "rejections": 18,
+          "fraction": 0.09,
+          "wilson_95": [
+            0.05768744886219316,
+            0.13776571876716542
+          ]
+        },
+        "gfl_product_bootstrap": {
+          "rejections": 11,
+          "fraction": 0.055,
+          "wilson_95": [
+            0.03098534170345884,
+            0.0957869987723084
+          ]
+        },
+        "shared_detection_bootstrap": {
+          "rejections": 12,
+          "fraction": 0.06,
+          "wilson_95": [
+            0.03465219425433187,
+            0.1019316929576627
+          ]
+        }
+      },
+      "gfl_product_chi2_minus_gfl_product_bootstrap": {
+        "paired_difference": 0.035,
+        "left_only": 7,
+        "right_only": 0
+      },
+      "gfl_product_bootstrap_minus_shared_detection_bootstrap": {
+        "paired_difference": -0.005,
+        "left_only": 5,
+        "right_only": 6
+      }
+    },
+    {
+      "scenario": "null_biased",
+      "completed": 200,
+      "failures": 0,
+      "observations_outside_unit_interval": 7,
+      "methods": {
+        "gfl_product_chi2": {
+          "rejections": 200,
+          "fraction": 1.0,
+          "wilson_95": [
+            0.9811546736227335,
+            1.0
+          ]
+        },
+        "gfl_product_bootstrap": {
+          "rejections": 198,
+          "fraction": 0.99,
+          "wilson_95": [
+            0.9642782382838231,
+            0.9972533418664555
+          ]
+        },
+        "shared_detection_bootstrap": {
+          "rejections": 9,
+          "fraction": 0.045,
+          "wilson_95": [
+            0.023852543001492997,
+            0.0832967040018196
+          ]
+        }
+      },
+      "gfl_product_chi2_minus_gfl_product_bootstrap": {
+        "paired_difference": 0.01,
+        "left_only": 2,
+        "right_only": 0
+      },
+      "gfl_product_bootstrap_minus_shared_detection_bootstrap": {
+        "paired_difference": 0.945,
+        "left_only": 189,
+        "right_only": 0
+      }
+    },
+    {
+      "scenario": "selection_unbiased",
+      "completed": 200,
+      "failures": 0,
+      "observations_outside_unit_interval": 0,
+      "methods": {
+        "gfl_product_chi2": {
+          "rejections": 187,
+          "fraction": 0.935,
+          "wilson_95": [
+            0.8919809207009312,
+            0.961623645350847
+          ]
+        },
+        "gfl_product_bootstrap": {
+          "rejections": 173,
+          "fraction": 0.865,
+          "wilson_95": [
+            0.8107086162924745,
+            0.9055342954521209
+          ]
+        },
+        "shared_detection_bootstrap": {
+          "rejections": 118,
+          "fraction": 0.59,
+          "wilson_95": [
+            0.5207645903369208,
+            0.6558432509151711
+          ]
+        }
+      },
+      "gfl_product_chi2_minus_gfl_product_bootstrap": {
+        "paired_difference": 0.07,
+        "left_only": 14,
+        "right_only": 0
+      },
+      "gfl_product_bootstrap_minus_shared_detection_bootstrap": {
+        "paired_difference": 0.275,
+        "left_only": 60,
+        "right_only": 5
+      }
+    },
+    {
+      "scenario": "selection_biased",
+      "completed": 200,
+      "failures": 0,
+      "observations_outside_unit_interval": 4,
+      "methods": {
+        "gfl_product_chi2": {
+          "rejections": 181,
+          "fraction": 0.905,
+          "wilson_95": [
+            0.8563983883518006,
+            0.9383368972826135
+          ]
+        },
+        "gfl_product_bootstrap": {
+          "rejections": 171,
+          "fraction": 0.855,
+          "wilson_95": [
+            0.7995133246921847,
+            0.8971064935799559
+          ]
+        },
+        "shared_detection_bootstrap": {
+          "rejections": 127,
+          "fraction": 0.635,
+          "wilson_95": [
+            0.566317026527406,
+            0.698594735350732
+          ]
+        }
+      },
+      "gfl_product_chi2_minus_gfl_product_bootstrap": {
+        "paired_difference": 0.05,
+        "left_only": 10,
+        "right_only": 0
+      },
+      "gfl_product_bootstrap_minus_shared_detection_bootstrap": {
+        "paired_difference": 0.22,
+        "left_only": 52,
+        "right_only": 8
+      }
+    }
+  ]
+}

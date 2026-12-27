@@ -1,0 +1,74 @@
+{
+  "repository": "https://github.com/egunnars/phenotypic_switching_inference",
+  "commit": "8fdc3d6cd88e079dfbcb1ae07a48420791cfad4e",
+  "download_date": "2026-12-22",
+  "verification": "Each raw file matched its Git blob SHA-1 in the locally preserved tree for the fixed commit.",
+  "files": [
+    {
+      "path": "data/reference/gfl2023/neg_log_likelihood_frac_error_simple.m",
+      "upstream_path": "Background codes/neg_log_likelihood_frac_error_simple.m",
+      "url": "https://raw.githubusercontent.com/egunnars/phenotypic_switching_inference/8fdc3d6cd88e079dfbcb1ae07a48420791cfad4e/Background%20codes/neg_log_likelihood_frac_error_simple.m",
+      "git_blob_sha1": "a473f5a96f9a87227c7baec34bd2d2da88321547",
+      "sha256": "9ead23fe077d9a54689524392a7237839dff4985a05f9ec5da2793e144f712d0",
+      "bytes": 865
+    },
+    {
+      "path": "data/reference/gfl2023/estimation_mle_frac_error_simple.m",
+      "upstream_path": "Background codes/estimation_mle_frac_error_simple.m",
+      "url": "https://raw.githubusercontent.com/egunnars/phenotypic_switching_inference/8fdc3d6cd88e079dfbcb1ae07a48420791cfad4e/Background%20codes/estimation_mle_frac_error_simple.m",
+      "git_blob_sha1": "a21e4a8fd718e04028858a9ec7435f628dd50d73",
+      "sha256": "145bb44fef6e6fbd5fe1ba163097d7e1c11f097882e1839dd8fc99e015431574",
+      "bytes": 1572
+    },
+    {
+      "path": "data/reference/gfl2023/params_extract_frac.m",
+      "upstream_path": "Background codes/params_extract_frac.m",
+      "url": "https://raw.githubusercontent.com/egunnars/phenotypic_switching_inference/8fdc3d6cd88e079dfbcb1ae07a48420791cfad4e/Background%20codes/params_extract_frac.m",
+      "git_blob_sha1": "2d41fe3874eb80058b0cc7894c9b5fdcc812331a",
+      "sha256": "d449fde241412022bf14de33fcdbf88c41c7dac613f5bc03a07c895d5b0b0630",
+      "bytes": 355
+    },
+    {
+      "path": "data/reference/gfl2023/estimation_simple_frac.m",
+      "upstream_path": "Background codes/estimation_simple_frac.m",
+      "url": "https://raw.githubusercontent.com/egunnars/phenotypic_switching_inference/8fdc3d6cd88e079dfbcb1ae07a48420791cfad4e/Background%20codes/estimation_simple_frac.m",
+      "git_blob_sha1": "d07a049e1295e8df5edcface93a4e2364d7e53cb",
+      "sha256": "1a88a7fb2fbb83a3752a4da9ac75b4024ad1a9e16b41839d53ce7c3a24ea1406",
+      "bytes": 1714
+    },
+    {
+      "path": "data/reference/gfl2023/ci_left_endpoint_frac_error_simple.m",
+      "upstream_path": "Background codes/ci_left_endpoint_frac_error_simple.m",
+      "url": "https://raw.githubusercontent.com/egunnars/phenotypic_switching_inference/8fdc3d6cd88e079dfbcb1ae07a48420791cfad4e/Background%20codes/ci_left_endpoint_frac_error_simple.m",
+      "git_blob_sha1": "bac5f5f5e9aa5f274565b88dbab880358d5321bb",
+      "sha256": "62ee004a7bfbe386109de12bfc70ff6aacd78a78a4aee7f1812b0d25c0fc6b0b",
+      "bytes": 1532
+    },
+    {
+      "path": "data/reference/gfl2023/ci_right_endpoint_frac_error_simple.m",
+      "upstream_path": "Background codes/ci_right_endpoint_frac_error_simple.m",
+      "url": "https://raw.githubusercontent.com/egunnars/phenotypic_switching_inference/8fdc3d6cd88e079dfbcb1ae07a48420791cfad4e/Background%20codes/ci_right_endpoint_frac_error_simple.m",
+      "git_blob_sha1": "adf30f4806951aa7fd05b724529b5beed5aacd46",
+      "sha256": "0957c58ceeffb64efd417bcdce511c7989958f94f08fb1c1446a774ad44249a8",
+      "bytes": 1534
+    },
+    {
+      "path": "data/reference/gfl2023/Script_fractional_Model_IIa.m",
+      "upstream_path": "Scripts/Script_fractional_Model_IIa.m",
+      "url": "https://raw.githubusercontent.com/egunnars/phenotypic_switching_inference/8fdc3d6cd88e079dfbcb1ae07a48420791cfad4e/Scripts/Script_fractional_Model_IIa.m",
+      "git_blob_sha1": "ce485e7e22981ffe78bedec6ae58f03055f7f654",
+      "sha256": "3364cb972c7df089374bf59c35f94523defbb6098688c074aa85e1725bdf9fe6",
+      "bytes": 17050
+    },
+    {
+      "path": "data/reference/gfl2023/Script_fractional_Model_Ia.m",
+      "upstream_path": "Scripts/Script_fractional_Model_Ia.m",
+      "url": "https://raw.githubusercontent.com/egunnars/phenotypic_switching_inference/8fdc3d6cd88e079dfbcb1ae07a48420791cfad4e/Scripts/Script_fractional_Model_Ia.m",
+      "git_blob_sha1": "49c3002283baedf2495159125ccac850e28fdc90",
+      "sha256": "beb66bc2f082565c011d760b8b8ce12be8aa7ac13b89c6fe7729f4a89c9351ca",
+      "bytes": 16995
+    }
+  ],
+  "license": "No explicit licence found in the saved tree for the pinned commit; upstream MATLAB files are not redistributed.",
+  "retrieval": "python scripts/fetch_reference_data.py --dataset gfl"
+}

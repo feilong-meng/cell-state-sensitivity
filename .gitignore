@@ -1,0 +1,32 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.mplconfig/
+
+# Locally retrieved upstream code: no redistribution licence identified
+data/reference/gfl2023/*.m
+data/raw/sw620/
+*.part
+
+# Manuscript drafts and local working materials
+manuscript/
+*.docx
+*.odt
+*.tmp
+*.log
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+
+# Optional previews and generated reports; SVG sources remain trackable
+figures/*.png
+results/comparison/verification.json
+results/comparison/real_data_comparison.md
+results/phase2/example/my_analysis.json

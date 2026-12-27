@@ -1,0 +1,77 @@
+{
+  "checked_utc": "2026-12-27T07:48:46.045405+00:00",
+  "python": "3.13.9",
+  "platform": "linux",
+  "machine": "x86_64",
+  "locked_packages": {
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.69.1",
+    "iniconfig": "2.3.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pillow": "13.0.0",
+    "pluggy": "1.7.0",
+    "Pygments": "2.21.0",
+    "pyparsing": "3.3.4",
+    "pytest": "9.2.0",
+    "python-dateutil": "4.0.0",
+    "scipy": "1.18.1",
+    "tzdata": "2026.6"
+  },
+  "environment_validation": "Existing Python environment matches every pinned package; pip check passed. A clean network installation was not performed.",
+  "pytest": {
+    "command": "python -m pytest -q -p no:cacheprovider",
+    "passed": 48,
+    "failed": 0,
+    "seconds": 3.14
+  },
+  "saved_benchmark_records": {
+    "main_counts": 2000,
+    "detection_difference": 600,
+    "beta_binomial": 600,
+    "gaussian_comparison": 800
+  },
+  "saved_results_verified": true,
+  "hcc38_preparation_byte_identical": true,
+  "observations_checked": {
+    "sw620_reported_means": 24,
+    "hcc38_postbaseline": 60
+  },
+  "reference_download": {
+    "files": 8,
+    "online_retrieval_and_sha256_verified": true,
+    "local_copy_and_sha256_verified": true,
+    "upstream_files_bundled": false
+  },
+  "entrypoint_execution_checks": "execution_checks.json",
+  "real_data_fitting": {
+    "starts": 8,
+    "seed": 20261222,
+    "maximum_absolute_nll_difference": 0.0
+  },
+  "figure_generation": {
+    "regenerated": [
+      "2",
+      "3",
+      "4",
+      "S1",
+      "S2"
+    ],
+    "editable_schematic_supplied": [
+      "1"
+    ],
+    "font": "Liberation Sans"
+  },
+  "numerical_audits": {
+    "multistart_cases": 22,
+    "paired_beta_binomial_reruns": 600,
+    "changed_p_values": 66,
+    "changed_rejection_decisions": 0,
+    "hcc38_bound_records": 15
+  },
+  "full_scale_benchmarks_rerun_during_release_preparation": false,
+  "source_policy": "Five numerical modules and three benchmark runners are byte-identical to the archived analysis source. Release adapters change paths, provenance handling, reporting and figure export only."
+}

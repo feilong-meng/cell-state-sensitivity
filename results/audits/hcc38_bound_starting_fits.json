@@ -1,0 +1,74 @@
+{
+  "description": "Saved numerical starting matrices used by the HCC38 rate-bound sensitivity calculation; not an alternative final model comparison.",
+  "source_artifact": "historical results/phase2/hcc38_model_check.json",
+  "source_artifact_sha256": "a7cb57a12f4f28bb1a97618fc38bbd0c5d20d1b8715e2a50293efc69ad2023a6",
+  "observations": "data/phase2/hcc38_fig5e_postbaseline.csv",
+  "observations_sha256": "7c081d6b5ae91b4872a45713ec57b18041f4812b9e5fc2b8ecf74ee68e5c8529",
+  "individual_conditions": [
+    {
+      "condition": "control_IgG",
+      "B": [
+        [
+          0.3263228986792027,
+          0.00870767487360036
+        ],
+        [
+          1.580224735450915,
+          0.0
+        ]
+      ]
+    },
+    {
+      "condition": "anti_TGFbeta",
+      "B": [
+        [
+          0.4215351151142321,
+          0.004707731054786996
+        ],
+        [
+          4.999999999999998,
+          0.0
+        ]
+      ]
+    },
+    {
+      "condition": "DMSO",
+      "B": [
+        [
+          0.3557432166569609,
+          0.009035563207042265
+        ],
+        [
+          1.9147190976620814,
+          0.0
+        ]
+      ]
+    },
+    {
+      "condition": "LGK974",
+      "B": [
+        [
+          0.3607878432375719,
+          0.008459214914453957
+        ],
+        [
+          1.6725255908462056,
+          0.0
+        ]
+      ]
+    },
+    {
+      "condition": "AG490",
+      "B": [
+        [
+          0.40132519382134674,
+          0.0072403262288083395
+        ],
+        [
+          4.999999999999998,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

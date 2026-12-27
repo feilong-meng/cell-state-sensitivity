@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-22",
+  "arguments": {
+    "backend": "beta_binomial",
+    "replicates": 200,
+    "resamples": 199,
+    "trials": 500,
+    "delta": 0.3,
+    "workers": 12,
+    "label": "bb_main"
+  },
+  "scenarios": [
+    {
+      "name": "bb_overdispersed_null",
+      "backend": "beta_binomial",
+      "source_sid": 9,
+      "kind": "in_model_null",
+      "settings": {
+        "capture": [
+          2.0,
+          2.0
+        ],
+        "overdispersion": 80.0
+      }
+    },
+    {
+      "name": "bb_overdispersed_selection",
+      "backend": "beta_binomial",
+      "source_sid": 6,
+      "kind": "detectable_alternative",
+      "settings": {
+        "capture": [
+          2.0,
+          2.0
+        ],
+        "overdispersion": 80.0,
+        "growth_difference": [
+          0.0,
+          0.08
+        ]
+      }
+    },
+    {
+      "name": "bb_binomial_limit",
+      "backend": "beta_binomial",
+      "source_sid": 1,
+      "kind": "concentration_limit_stress",
+      "settings": {
+        "capture": [
+          2.0,
+          2.0
+        ]
+      }
+    }
+  ],
+  "alpha": 0.05,
+  "gamma": 4.0,
+  "delta_definition": "abs(log(d1)-log(d2)) <= delta",
+  "beta_binomial_concentration": "One common kappa, separately estimated in null and alternative",
+  "status": "Development benchmark chosen after main benchmark; not independent confirmation",
+  "seed_rule": "2026122200 + source_sid*100000 + replicate*1000; paired with main where observation model matches",
+  "implementation_sha256": {
+    "src/joint_inference.py": "49b2095a3b59acedcb6a389077f5d8fbaeb6e5aca80275dfa5cd904334ca80c1",
+    "src/overdispersed_inference.py": "67c7bd74244f8148ecc37403b3f15696703701cb39b1b177cdaecb608b5e0a6e",
+    "src/drift_inference.py": "e5e955375c5e4dec790552815cd0c9c97729cf5298a5f4fb517feea9ec68e7cc",
+    "scripts/run_extensions_benchmark.py": "b16e4f3964038a534d792f8e7ace03cf9552faf19f1d5866a830260afae59ae4"
+  },
+  "warning": "Neither extension handles correlated longitudinal or culture measurements; not combined with each other"
+}

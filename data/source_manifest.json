@@ -1,0 +1,40 @@
+[
+  {
+    "dataset": "emt",
+    "source_url": "https://raw.githubusercontent.com/Paras-Jain20/EMT-Cell-non-autonomus-interactions/24ea69d156283069922f8f54cb83e4c84db7d3af/Experimetal%20Data/Yamamoto%20et%20al.%202017/EMT2017-data.xlsx",
+    "repository": "Paras-Jain20/EMT-Cell-non-autonomus-interactions",
+    "git_commit": "24ea69d156283069922f8f54cb83e4c84db7d3af",
+    "git_blob_sha": "1032a4c08c201469c9ab9a3a988b846fbd865bd1",
+    "local_path": "data/raw/emt/Experimetal Data/Yamamoto et al. 2017/EMT2017-data.xlsx",
+    "downloaded_utc": "2026-12-21T01:52:35.607653+00:00",
+    "size_bytes": 16417,
+    "sha256": "f3883c0329c75be98c2306f5e1e695170330fdadb90b629ed451471766a34bd2",
+    "license": "CC0-1.0",
+    "included_in_release": true
+  },
+  {
+    "dataset": "emt",
+    "source_url": "https://raw.githubusercontent.com/Paras-Jain20/EMT-Cell-non-autonomus-interactions/24ea69d156283069922f8f54cb83e4c84db7d3af/LICENSE",
+    "repository": "Paras-Jain20/EMT-Cell-non-autonomus-interactions",
+    "git_commit": "24ea69d156283069922f8f54cb83e4c84db7d3af",
+    "git_blob_sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+    "local_path": "data/raw/emt/LICENSE",
+    "downloaded_utc": "2026-12-21T01:52:52.777043+00:00",
+    "size_bytes": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "license": "CC0-1.0",
+    "included_in_release": true
+  },
+  {
+    "dataset": "sw620",
+    "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0084654.s005&type=supplementary",
+    "local_path": "data/raw/sw620/Wang2014_File_S1.doc",
+    "downloaded_utc": "2026-12-21T01:53:50.655230+00:00",
+    "size_bytes": 233472,
+    "sha256": "ca96f62d6d24830eadb071c8a99624acea6b85d6c66bd5b100cf0fea5b076e2b",
+    "license": "CC BY 4.0, as linked by the PLOS source article",
+    "included_in_release": false,
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "copyright": "Copyright 2014 Wang et al."
+  }
+]

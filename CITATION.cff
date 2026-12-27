@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite this software release when using the implementation or reproduction materials."
+type: software
+title: "Joint sensitivity analysis of differential growth from biased cell-state proportions"
+version: 1.0.0
+repository-code: "https://github.com/feilong-meng/cell-state-sensitivity"
+authors:
+  - given-names: Qibo
+    family-names: Fu
+  - given-names: Yanchun
+    family-names: Ji
+  - given-names: Yinglong
+    family-names: Gao
+  - given-names: Feilong
+    family-names: Meng
+license: MIT
+abstract: >-
+  Python implementation and reproduction materials for joint sensitivity
+  analysis of equal-growth compatibility under biased cell-state detection.
+  Includes binomial inference, separate overdispersion and between-condition
+  detection extensions, a matched Gaussian comparison and published cell-line
+  examples. Third-party data retain their source licences.
+keywords:
+  - cell-state plasticity
+  - differential growth
+  - detection bias
+  - sensitivity analysis
+  - parametric bootstrap

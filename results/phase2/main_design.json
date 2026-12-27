@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-22",
+  "scenarios": [
+    {
+      "name": "null_unbiased",
+      "kind": "in_model_null",
+      "capture": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "null_biased_interior",
+      "kind": "in_model_null",
+      "capture": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "name": "null_capture_boundary",
+      "kind": "in_model_null",
+      "capture": [
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "name": "null_near_boundary",
+      "kind": "in_model_null",
+      "capture": [
+        3.8,
+        3.8
+      ]
+    },
+    {
+      "name": "null_slow_switching",
+      "kind": "in_model_null",
+      "capture": [
+        2.0,
+        2.0
+      ],
+      "rates": [
+        [
+          0.003,
+          0.002
+        ],
+        [
+          0.002,
+          0.004
+        ]
+      ]
+    },
+    {
+      "name": "selection_moderate",
+      "kind": "detectable_alternative",
+      "capture": [
+        2.0,
+        2.0
+      ],
+      "growth_difference": [
+        0.0,
+        0.04
+      ]
+    },
+    {
+      "name": "selection_strong",
+      "kind": "detectable_alternative",
+      "capture": [
+        2.0,
+        2.0
+      ],
+      "growth_difference": [
+        0.0,
+        0.08
+      ]
+    },
+    {
+      "name": "selection_equivalent_to_null",
+      "kind": "observational_null",
+      "capture": [
+        2.0,
+        2.0
+      ],
+      "growth_difference": [
+        0.08,
+        0.09
+      ]
+    },
+    {
+      "name": "capture_drift_no_selection",
+      "kind": "assumption_violation",
+      "capture": [
+        2.0,
+        2.6
+      ]
+    },
+    {
+      "name": "overdispersed_no_selection",
+      "kind": "assumption_violation",
+      "capture": [
+        2.0,
+        2.0
+      ],
+      "overdispersion": 80.0
+    }
+  ],
+  "arguments": {
+    "replicates": 200,
+    "resamples": 199,
+    "trials": 500,
+    "workers": 12,
+    "label": "main"
+  },
+  "alpha": 0.05,
+  "test": "Fitted-null parametric-bootstrap LR; no exact finite-sample guarantee",
+  "units": "days, independent samples of known size",
+  "purpose": "Method development benchmark, not biological findings"
+}

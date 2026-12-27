@@ -1,0 +1,16 @@
+dataset,initial_sort,background,nominal_initial_labeled_fraction,condition,matched_control,source_row_order,within_condition_series_id,source_sheet,source_row,fraction_M_day_0,fraction_M_day_3,fraction_M_day_6,fraction_M_day_9,fraction_M_day_12
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,control_IgG,control_IgG,1,Fig5e_control_IgG_source_row_4,Fig5e,4,0.0014000000000000002,0.0379,0.1182,0.1576,0.1643
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,control_IgG,control_IgG,2,Fig5e_control_IgG_source_row_5,Fig5e,5,0.0021,0.0352,0.09699999999999999,0.1445,0.1858
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,control_IgG,control_IgG,3,Fig5e_control_IgG_source_row_6,Fig5e,6,0.0006,0.0493,0.1027,0.1528,0.1788
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,anti_TGFbeta,control_IgG,1,Fig5e_anti_TGFbeta_source_row_8,Fig5e,8,0.0014000000000000002,0.0203,0.0726,0.0791,0.09380000000000001
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,anti_TGFbeta,control_IgG,2,Fig5e_anti_TGFbeta_source_row_9,Fig5e,9,0.0021,0.0265,0.0694,0.0736,0.0805
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,anti_TGFbeta,control_IgG,3,Fig5e_anti_TGFbeta_source_row_10,Fig5e,10,0.0006,0.0226,0.06480000000000001,0.0702,0.08470000000000001
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,DMSO,DMSO,1,Fig5e_DMSO_source_row_12,Fig5e,12,0.0014000000000000002,0.0518,0.1245,0.15789999999999998,0.1595
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,DMSO,DMSO,2,Fig5e_DMSO_source_row_13,Fig5e,13,0.0021,0.0366,0.0973,0.1384,0.1743
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,DMSO,DMSO,3,Fig5e_DMSO_source_row_14,Fig5e,14,0.0006,0.0397,0.1134,0.1408,0.1707
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,LGK974,DMSO,1,Fig5e_LGK974_source_row_16,Fig5e,16,0.0014000000000000002,0.0454,0.1281,0.1724,0.2116
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,LGK974,DMSO,2,Fig5e_LGK974_source_row_17,Fig5e,17,0.0021,0.0401,0.1162,0.1437,0.1681
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,LGK974,DMSO,3,Fig5e_LGK974_source_row_18,Fig5e,18,0.0006,0.0384,0.1003,0.1502,0.1753
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,AG490,DMSO,1,Fig5e_AG490_source_row_20,Fig5e,20,0.0014000000000000002,0.0369,0.0828,0.0805,0.07769999999999999
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,AG490,DMSO,2,Fig5e_AG490_source_row_21,Fig5e,21,0.0021,0.0288,0.07490000000000001,0.0973,0.0867
+HCC38_Yamamoto2017_Fig5e,EpCAM_positive_Venus_positive,ninefold_excess_unlabeled_EpCAM_negative,0.1,AG490,DMSO,3,Fig5e_AG490_source_row_22,Fig5e,22,0.0006,0.0347,0.0681,0.07719999999999999,0.0825
